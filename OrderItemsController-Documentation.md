@@ -1,4 +1,4 @@
-# We will see the OrdersController endpoint belonging to Orders from our tables.
+# We will see the OrderItemsController endpoint belonging to OrderItems from our tables.
 
 ![image](https://github.com/YigithanYY/BikeStores/assets/120416645/2d5cb6eb-42be-48f1-9121-d2bd59ee2774)
 
